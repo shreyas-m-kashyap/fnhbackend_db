@@ -1,0 +1,18 @@
+{
+  "WELCOME10": {
+    "type": "percent",
+    "value": 10,
+    "min_subtotal": 499,
+    "max_discount": 150,
+    "active": true,
+    "expires_at": ""
+  },
+  "BLOOM100": {
+    "type": "flat",
+    "value": 100,
+    "min_subtotal": 999,
+    "max_discount": 100,
+    "active": true,
+    "expires_at": ""
+  }
+}

@@ -1,0 +1,7 @@
+fnh-catalog/
+├── README.md
+├── data/
+│   ├── products.json
+│   └── promocodes.json
+└── images/
+    └── .gitkeep
