@@ -38,7 +38,7 @@
         "code": "b",
         "color": "Lovely Lavender",
         "images": [
-          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-001-LAV.png"
+          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@test/images/FNH-POT-001-LAV.png"
         ],
         "in_stock": true,
         "price": 449,
