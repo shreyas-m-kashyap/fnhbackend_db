@@ -49,7 +49,7 @@
         "code": "c",
         "color": "Blush Blue (Special Edition)",
         "images": [
-          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-001-BLU-SE.png"
+          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@test/images/FNH-POT-001-BLU-SE.png"
         ],
         "in_stock": true,
         "price": 1599,
