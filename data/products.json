@@ -1,203 +1,228 @@
 [
   {
-    "id": "FNH-POT-001",
-    "name": "Tulips table top decors",
-    "category": "Tabletop Pots",
-    "featured": true,
-    "default_variant": "a",
-    "yarn": "100% HandMade",
-    "lead_time": "Ready in 24h",
     "care": "Blow-Dry only",
+    "category": "Tabletop Pots",
+    "default_variant": "a",
     "description": "Handmade crochet tulip decor for tabletops, shelves, or gifting.",
+    "featured": true,
+    "id": "FNH-POT-001",
+    "lead_time": "Ready in 24h",
+    "name": "Tulips table top decors",
+    "reviews": [
+      {
+        "author": "Ananya R.",
+        "comment": "Got so many compliments from my IG followers on the first day.",
+        "date": "Dec 2026",
+        "rating": 5
+      },
+      {
+        "author": "Meera K.",
+        "comment": "Really beautiful and well-made!",
+        "date": "Nov 2026",
+        "rating": 5
+      }
+    ],
     "variants": [
       {
         "code": "a",
-        "sku": "FNH-POT-001-PNK",
         "color": "Pretty Pink",
-        "swatch": "#e88da1",
-        "price": 499,
-        "in_stock": true,
         "images": [
-          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-001-PNK.png"
-        ]
+          "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@test/images/FNH-POT-001-PNK.png"
+        ],
+        "in_stock": true,
+        "price": 499,
+        "sku": "FNH-POT-001-PNK",
+        "swatch": "#e88da1"
       },
       {
         "code": "b",
-        "sku": "FNH-POT-001-LAV",
         "color": "Lovely Lavender",
-        "swatch": "#a88fc7",
-        "price": 449,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-001-LAV.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 449,
+        "sku": "FNH-POT-001-LAV",
+        "swatch": "#a88fc7"
       },
       {
         "code": "c",
-        "sku": "FNH-POT-001-BLU-SE",
         "color": "Blush Blue (Special Edition)",
-        "swatch": "#7fa6c9",
-        "price": 1599,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-001-BLU-SE.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 1599,
+        "sku": "FNH-POT-001-BLU-SE",
+        "swatch": "#7fa6c9"
       }
     ],
-    "reviews": [
-      { "author": "Ananya R.", "rating": 5, "date": "Dec 2026", "comment": "Got so many compliments from my IG followers on the first day." },
-      { "author": "Meera K.", "rating": 5, "date": "Nov 2026", "comment": "Really beautiful and well-made!" }
-    ]
+    "yarn": "100% HandMade"
   },
   {
-    "id": "FNH-POT-002",
-    "name": "White and Pink tabletop pots",
-    "category": "Multicolor Pots",
-    "featured": true,
-    "default_variant": "main",
-    "yarn": "Combo pack of Two",
-    "lead_time": "Made to order (2-3 days)",
     "care": "Blow-Dry only",
+    "category": "Multicolor Pots",
+    "default_variant": "main",
     "description": "Handmade crochet tabletop pots in white and pink, perfect for gifting or home decor.",
+    "featured": true,
+    "id": "FNH-POT-002",
+    "lead_time": "Made to order (2-3 days)",
+    "name": "White and Pink tabletop pots",
+    "reviews": [
+      {
+        "author": "Divya S.",
+        "comment": "Adorable gift add-on, neatly finished.",
+        "date": "Dec 2026",
+        "rating": 5
+      }
+    ],
     "variants": [
       {
         "code": "main",
-        "sku": "FNH-POT-002-2PK",
         "color": "Blush Rose",
-        "swatch": "#e39aa0",
-        "price": 649,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-002-2PK.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 649,
+        "sku": "FNH-POT-002-2PK",
+        "swatch": "#e39aa0"
       }
     ],
-    "reviews": [
-      { "author": "Divya S.", "rating": 5, "date": "Dec 2026", "comment": "Adorable gift add-on, neatly finished." }
-    ]
+    "yarn": "Combo pack of Two"
   },
   {
-    "id": "FNH-POT-003",
-    "name": "Tabletop Buddy",
-    "category": "Tabletop Pots",
-    "featured": false,
-    "default_variant": "a",
-    "yarn": "100% HandMade",
-    "lead_time": "Made to order | Colours customisable (4-6 days)",
     "care": "Blow-Dry only",
+    "category": "Tabletop Pots",
+    "default_variant": "a",
     "description": "Handmade crochet tabletop decor in multiple colors, perfect for gifting or home decor.",
+    "featured": false,
+    "id": "FNH-POT-003",
+    "lead_time": "Made to order | Colours customisable (4-6 days)",
+    "name": "Tabletop Buddy",
+    "reviews": [
+      {
+        "author": "Rhea M.",
+        "comment": "Cute desk buddy and holds its shape well.",
+        "date": "Dec 2026",
+        "rating": 4
+      }
+    ],
     "variants": [
       {
         "code": "a",
-        "sku": "FNH-POT-003-YLW",
         "color": "Sunflower Yellow",
-        "swatch": "#e6b83a",
-        "price": 499,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-003-YLW.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 499,
+        "sku": "FNH-POT-003-YLW",
+        "swatch": "#e6b83a"
       },
       {
         "code": "b",
-        "sku": "FNH-POT-003-PNK",
         "color": "Tulip - Light Pink",
-        "swatch": "#f0b4c1",
-        "price": 449,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-003-PNK.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 449,
+        "sku": "FNH-POT-003-PNK",
+        "swatch": "#f0b4c1"
       },
       {
         "code": "c",
-        "sku": "FNH-POT-003-RED",
         "color": "Sunflower Red",
-        "swatch": "#c44536",
-        "price": 449,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-003-RED.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 449,
+        "sku": "FNH-POT-003-RED",
+        "swatch": "#c44536"
       },
       {
         "code": "d",
-        "sku": "FNH-POT-003-MPK",
         "color": "Tulip - Multipack",
-        "swatch": "#7b9eb8",
-        "price": 799,
-        "in_stock": false,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-003-MPK.png"
-        ]
+        ],
+        "in_stock": false,
+        "price": 799,
+        "sku": "FNH-POT-003-MPK",
+        "swatch": "#7b9eb8"
       },
       {
         "code": "e",
-        "sku": "FNH-POT-003-MLT",
         "color": "Tulip - Multicolor",
-        "swatch": "#b06587",
-        "price": 499,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-POT-003-MLT.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 499,
+        "sku": "FNH-POT-003-MLT",
+        "swatch": "#b06587"
       }
     ],
-    "reviews": [
-      { "author": "Rhea M.", "rating": 4, "date": "Dec 2026", "comment": "Cute desk buddy and holds its shape well." }
-    ]
+    "yarn": "100% HandMade"
   },
   {
-    "id": "FNH-PEN-004",
-    "name": "Tulips pen holder",
-    "category": "Pen Holders",
-    "featured": false,
-    "default_variant": "main",
-    "yarn": "100% HandMade",
-    "lead_time": "Ready in 24h",
     "care": "Blow-Dry only",
+    "category": "Pen Holders",
+    "default_variant": "main",
     "description": "Handmade crochet pen holder, perfect for organizing pens and pencils.",
+    "featured": false,
+    "id": "FNH-PEN-004",
+    "lead_time": "Ready in 24h",
+    "name": "Tulips pen holder",
+    "reviews": [],
     "variants": [
       {
         "code": "main",
-        "sku": "FNH-PEN-004-PNK",
         "color": "Warm Pink",
-        "swatch": "#e28aa3",
-        "price": 599,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-PEN-004-PNK.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 599,
+        "sku": "FNH-PEN-004-PNK",
+        "swatch": "#e28aa3"
       }
     ],
-    "reviews": []
+    "yarn": "100% HandMade"
   },
   {
-    "id": "FNH-BOQ-005",
-    "name": "Bouquet",
-    "category": "Limited Edition",
-    "featured": true,
-    "default_variant": "main",
-    "yarn": "100% HandMade",
-    "lead_time": "Shipment in 24h",
     "care": "Blow-Dry only; store dry away from direct sunlight",
+    "category": "Limited Edition",
+    "default_variant": "main",
     "description": "Limited edition bouquet for your limited edition favorite person.",
+    "featured": true,
+    "id": "FNH-BOQ-005",
+    "lead_time": "Shipment in 24h",
+    "name": "Bouquet",
+    "reviews": [
+      {
+        "author": "Neha T.",
+        "comment": "Love the extra close-up photos—the wrapping and flower detailing look gorgeous.",
+        "date": "Dec 2026",
+        "rating": 5
+      }
+    ],
     "variants": [
       {
         "code": "main",
-        "sku": "FNH-BOQ-005-CRM",
         "color": "Classic Cream",
-        "swatch": "#efe6da",
-        "price": 649,
-        "in_stock": true,
         "images": [
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-BOQ-005-CRM.png",
           "https://cdn.jsdelivr.net/gh/shreyas-m-kashyap/fnhbackend_db@main/images/FNH-BOQ-005-CRM_1.png"
-        ]
+        ],
+        "in_stock": true,
+        "price": 649,
+        "sku": "FNH-BOQ-005-CRM",
+        "swatch": "#efe6da"
       }
     ],
-    "reviews": [
-      { "author": "Neha T.", "rating": 5, "date": "Dec 2026", "comment": "Love the extra close-up photos—the wrapping and flower detailing look gorgeous." }
-    ]
+    "yarn": "100% HandMade"
   }
 ]
